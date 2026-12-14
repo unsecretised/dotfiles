@@ -332,15 +332,15 @@ comb1 = "Alt + Cmd"
 "alt + Up"    = { move_node = "up"    }
 "alt + Right" = { move_node = "right" }
 
-"Cmd + 1" = { switch_to_workspace = 0 }
-"Cmd + 2" = { switch_to_workspace = 1 }
-"Cmd + 3" = { switch_to_workspace = 2 }
-"Cmd + 4" = { switch_to_workspace = 3 }
-"Cmd + 5" = { switch_to_workspace = 4 }
-"Cmd + 6" = { switch_to_workspace = 5 }
-"Cmd + 7" = { switch_to_workspace = 6 }
-"Cmd + 8" = { switch_to_workspace = 7 }
-"Cmd + 9" = { switch_to_workspace = 8 }
+"Alt + 1" = { switch_to_workspace = 0 }
+"Alt + 2" = { switch_to_workspace = 1 }
+"Alt + 3" = { switch_to_workspace = 2 }
+"Alt + 4" = { switch_to_workspace = 3 }
+"Alt + 5" = { switch_to_workspace = 4 }
+"Alt + 6" = { switch_to_workspace = 5 }
+"Alt + 7" = { switch_to_workspace = 6 }
+"Alt + 8" = { switch_to_workspace = 7 }
+"Alt + 9" = { switch_to_workspace = 8 }
 
 "comb1 + 1" = { move_window_to_workspace = 0 }
 "comb1 + 2" = { move_window_to_workspace = 1 }

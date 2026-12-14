@@ -46,7 +46,6 @@
         .{ .app_id = "com.superlogical.rex", .workspace = 4 },
         .{ .app_id = "com.officecommun.search", .workspace = 5 },
         .{ .app_id = "dev.sakuracord.SakuraCord", .workspace = 2 },
-        .{ .app_id = "com.apple.finder", .workspace = 1 },
     },
     .follow_app_resizes = false,
     .bsp_insert_point = .focused,

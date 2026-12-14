@@ -1,0 +1,25 @@
+{
+  "settings": {
+    "swipe": {
+      "enabled": true
+    },
+    "mouse_follows_display": true,
+    "focus_follows_mouse": false
+  },
+  "rules": [
+    {
+      "app": "com.apple.Music",
+      "workspace": 1,
+      "float": false
+    },
+    {
+      "app": "com.apple.finder",
+      "float": false
+    },
+    {
+      "app": "com.umangsurana.Jane",
+      "workspace": 3,
+      "float": false
+    }
+  ]
+}
